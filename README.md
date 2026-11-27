@@ -31,6 +31,7 @@
 | ANT2012LL13R2400A | 1 | LCSC | 0.3587 | 0.36 | [Link](https://www.lcsc.com/product-detail/C19192917.html) |
 | XC32M4-8.000-F18LJDT | 5 | LCSC | 0.1811 | 0.91 | [Link](https://www.lcsc.com/product-detail/C2905353.html) |
 | CF4052M00010001 | 5 | LCSC | 0.1179 | 0.59 | [Link](https://www.lcsc.com/product-detail/C7294606.html) |
+| PCB | 1 | JLPCB | 2 | 2 |  |
 | Estimated total shipping |  |  |  |  |  |
 <!--END_SECTION:BOM-TABLE-->
 
