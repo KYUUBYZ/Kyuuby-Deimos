@@ -2,33 +2,36 @@
 <!--START_SECTION:BOM-TABLE-->
 | Item | Qty | Supplier | Cost/item | Total Cost | link |
 | --- | --- | --- | --- | --- | --- |
-| 100nF | 11 | Unikeyic | $0.01 | $0.11 | [Link](https://www.unikeyic.com/products/ceramic-capacitors/0805b104k250ct/6132896.html?sku=1003001022740982) |
-| 2.2uF | 2 | Unikeyic | $0.03 | $0.06 | [Link](https://www.unikeyic.com/products/ceramic-capacitors/cga4j3x7r1c225kt0y0n/8873476.html?sku=1003001017784221) |
-| 1uF | 1 | Unikeyic | $0.03 | $0.03 | [Link](https://www.unikeyic.com/products/ceramic-capacitors/c0805c105j8nac7800/7749019.html?sku=1003001430122656) |
-| 4.7uF | 1 | Unikeyic | $0.02 | $0.02 | [Link](https://www.unikeyic.com/products/ceramic-capacitors/0805f475z160ct/21004299.html?sku=1003001428770251) |
-| 10uF | 2 | Unikeyic | $0.02 | $0.04 | [Link](https://www.unikeyic.com/products/ceramic-capacitors/tcc0805x5r106k250ft/29556797.html?sku=1003001012423182) |
-| 33pF | 2 | Unikeyic | $0.04 | $0.08 | [Link](https://www.unikeyic.com/products/ceramic-capacitors/cc0805frnpo9bn330/19420111.html?sku=1003001013968419) |
-| 10nF | 2 | Unikeyic | $0.01 | $0.02 | [Link](https://www.unikeyic.com/products/ceramic-capacitors/cc0805jrx7r9bb103/17962920.html?sku=1003001445184833) |
-| 470nF | 1 | Unikeyic | $0.01 | $0.01 | [Link](https://www.unikeyic.com/products/ceramic-capacitors/0805b474k250nt/19037919.html?sku=1003001014882301) |
-| 100pF | 1 | Unikeyic | $0.01 | $0.01 | [Link](https://www.unikeyic.com/products/ceramic-capacitors/0805b101k500nt/7374829.html?sku=1003001014881895) |
-| 0.5pF | 1 | Unikeyic | $0.02 | $0.02 | [Link](https://www.unikeyic.com/products/ceramic-capacitors/cc0805crnpo9bnr50/7291562.html?sku=100300109292912) |
-| 600R | 1 | Unikeyic | $0.01 | $0.01 | [Link](https://www.unikeyic.com/products/magnetic-beads/blm18ag601sn1d/23500677.html?sku=1003001442987065) |
-| SX1280IMLTRT | 1 | Unikeyic | $4.19 | $4.19 | [Link](https://www.unikeyic.com/products/wireless-transceiver/sx1280imltrt/10812057.html?sku=1003001031598558) |
-| USB_C_Receptacle_USB2.0_16P | 1 | Unikeyic | $0.06 | $0.06 | [Link](https://www.unikeyic.com/products/usb-dvi-hdmi-connectors/type-c-16pin-2md-073/22541599.html?sku=1003001021518676) |
-| 15uH | 1 | Unikeyic | $0.03 | $0.03 | [Link](https://www.unikeyic.com/products/chip-inductor/mlz2012m150wt000/23579160.html?sku=1003001444225920) |
-| 10k | 4 | Unikeyic | $0.00 | $0.00 | [Link](https://www.unikeyic.com/products/surface-mount-resistors/rtt051002ftp/8868151.html?sku=1003001017270744) |
-| 5.1k | 2 | Unikeyic | $0.00 | $0.00 | [Link](https://www.unikeyic.com/products/surface-mount-resistors/sc0805j5101f4anrh/691840803.html?sku=1003001042867065) |
-| 0R | 1 | Unikeyic | $0.01 | $0.01 | [Link](https://www.unikeyic.com/products/surface-mount-resistors/rtt050000ftp/30082103.html?sku=1003001013772933) |
-| 1k | 1 | Unikeyic | $0.00 | $0.00 | [Link](https://www.unikeyic.com/products/surface-mount-resistors/0805w8f1001t5e/1478193.html?sku=1003001012328861) |
-| STM32F405RGTx | 1 | LCSC | $6.88 | $6.88 | [Link](https://www.lcsc.com/product-detail/C15742.html) |
-| BMI270 | 1 | Unikeyic | $1.12 | $1.12 | [Link](https://www.unikeyic.com/products/accelerometers/bmi270/35035999.html?sku=1003001445188098) |
-| W25Q128DR-TD | 1 | LCSC | $2.52 | $2.52 | [Link](https://www.lcsc.com/product-detail/C49211308.html) |
-| AP2112K-3.3TRG1 | 1 | Unikeyic | $0.05 | $0.05 | [Link](https://www.unikeyic.com/products/ldo-controller/ap2112k-3-3trg1/35425428.html?sku=1003001026995398) |
-| USBLC6-2SC6 | 1 | Unikeyic | $0.03 | $0.03 | [Link](https://www.unikeyic.com/products/esd-suppressors/usblc6-2sc6/14464614.html?sku=1003001443023533) |
-| Antenna | 1 | LCSC | $0.37 | $0.37 | [Link](https://www.lcsc.com/product-detail/C19192917.html) |
-| 8MHz | 1 | Unikeyic | $0.09 | $0.09 | [Link](https://www.unikeyic.com/products/crystals/xc32m4-8-000-f20njdt/688055058.html?sku=1003001042451847) |
-| 52MHz | 1 | LCSC | $0.12 | $0.12 | [Link](https://www.lcsc.com/product-detail/C7294606.html) |
-| Estimated total shipping | 1 |  |  | $17.00 |  |
+| CC0805KRX7R9BB104 | 20 | LCSC | 0.0139 | 0.28 | [Link](https://www.lcsc.com/product-detail/C49678.html) |
+| CL21B225KAFNNNE | 10 | LCSC | 0.0238 | 0.24 | [Link](https://www.lcsc.com/product-detail/C19110.html) |
+| AC0805KKX7R5BB105 | 20 | LCSC | 0.0290 | 0.58 | [Link](https://www.lcsc.com/product-detail/C3869051.html) |
+| CL21A475KAQNNNE | 20 | LCSC | 0.0223 | 0.45 | [Link](https://www.lcsc.com/product-detail/C1779.html) |
+| CL21A106KAYNNNE | 20 | LCSC | 0.0309 | 0.62 | [Link](https://www.lcsc.com/product-detail/C15850.html) |
+| CC0805JRNPO9BN330 | 100 | LCSC | 0.0067 | 0.67 | [Link](https://www.lcsc.com/product-detail/C107115.html) |
+| TCC0805X7R103K251DT | 100 | LCSC | 0.0061 | 0.61 | [Link](https://www.lcsc.com/product-detail/C282726.html) |
+| CL21B474KBFNNNE | 20 | LCSC | 0.0183 | 0.37 | [Link](https://www.lcsc.com/product-detail/C13967.html) |
+| MCA08HQ0R8C251T7 | 5 | LCSC | 0.3037 | 1.52 | [Link](https://www.lcsc.com/product-detail/C42432083.html) |
+| TCC0805COG101J500BT | 50 | LCSC | 0.0053 | 0.27 | [Link](https://www.lcsc.com/product-detail/C376859.html) |
+| MCA08HQ0R5C251T7 | 5 | LCSC | 0.2234 | 1.12 | [Link](https://www.lcsc.com/product-detail/C42432082.html) |
+| MCA08HQ1R2C251T7 | 5 | LCSC | 0.3010 | 1.51 | [Link](https://www.lcsc.com/product-detail/C42432085.html) |
+| MPZ1608S601ATA00 | 10 | LCSC | 0.0127 | 0.13 | [Link](https://www.lcsc.com/product-detail/C107335.html) |
+| SX1280IMLTRT | 1 | LCSC | 4.6402 | 4.64 | [Link](https://www.lcsc.com/product-detail/C125969.html) |
+| TYPE-C16PIN | 10 | LCSC | 0.0596 | 0.60 | [Link](https://www.lcsc.com/product-detail/C393939.html) |
+| MLZ2012M150WT000 | 10 | LCSC | 0.0745 | 0.75 | [Link](https://www.lcsc.com/product-detail/C383402.html) |
+| AHW2012C-3N0JTF | 10 | LCSC | 0.0378 | 0.38 | [Link](https://www.lcsc.com/product-detail/C19633912.html) |
+| 0805W8F1002T5E | 100 | LCSC | 0.0032 | 0.32 | [Link](https://www.lcsc.com/product-detail/C17414.html) |
+| 0805W8F5101T5E | 100 | LCSC | 0.0027 | 0.27 | [Link](https://www.lcsc.com/product-detail/C27834.html) |
+| HRC0805J000 FNTN | 100 | LCSC | 0.0016 | 0.16 | [Link](https://www.lcsc.com/product-detail/C54921246.html) |
+| RC0805FR-071KL | 100 | LCSC | 0.0028 | 0.28 | [Link](https://www.lcsc.com/product-detail/C95781.html) |
+| STM32F405RGT6 | 1 | LCSC | 6.6009 | 6.60 | [Link](https://www.lcsc.com/product-detail/C15742.html) |
+| BMI270 | 1 | LCSC | 2.4123 | 2.41 | [Link](https://www.lcsc.com/product-detail/C2836813.html) |
+| W25Q128DR-TD | 1 | LCSC | 2.5194 | 2.52 | [Link](https://www.lcsc.com/product-detail/C49211308.html) |
+| AP2112K-3.3TRG1 | 5 | LCSC | 0.1121 | 0.56 | [Link](https://www.lcsc.com/product-detail/C23380830.html) |
+| USBLC6-2SC6 | 5 | LCSC | 0.1536 | 0.77 | [Link](https://www.lcsc.com/product-detail/C7519.html) |
+| ANT2012LL13R2400A | 1 | LCSC | 0.3587 | 0.36 | [Link](https://www.lcsc.com/product-detail/C19192917.html) |
+| XC32M4-8.000-F18LJDT | 5 | LCSC | 0.1811 | 0.91 | [Link](https://www.lcsc.com/product-detail/C2905353.html) |
+| CF4052M00010001 | 5 | LCSC | 0.1179 | 0.59 | [Link](https://www.lcsc.com/product-detail/C7294606.html) |
+| Estimated total shipping |  |  |  |  |  |
 <!--END_SECTION:BOM-TABLE-->
 
 
