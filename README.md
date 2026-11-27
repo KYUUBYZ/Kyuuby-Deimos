@@ -32,7 +32,7 @@
 | XC32M4-8.000-F18LJDT | 5 | LCSC | 0.1811 | 0.91 | [Link](https://www.lcsc.com/product-detail/C2905353.html) |
 | CF4052M00010001 | 5 | LCSC | 0.1179 | 0.59 | [Link](https://www.lcsc.com/product-detail/C7294606.html) |
 | PCB | 1 | JLPCB | 2 | 2 |  |
-| Estimated total shipping |  |  |  |  |  |
+| Estimated total shipping |  |  | 0.50 | 0.50 |  |
 <!--END_SECTION:BOM-TABLE-->
 
 
