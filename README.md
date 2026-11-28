@@ -44,13 +44,13 @@ Its only purpose for now is to be a test to see if my design can works, so in th
 You will find a "detailed" (hope its detailed enough) guide in /Firmware.
 
 # Schematic: 
-<img width="1478" height="839" alt="image" src="https://github.com/user-attachments/assets/d644e55b-9af6-4cb6-8fe1-a8b0d4084b8b" />
+<img width="1478" height="839" alt="image" src="https://github.com/KYUUBYZ/Kyuuby-Deimos/blob/main/Images/Kyuuby-Deimos-Physical%20View.png" />
 
 # PCB:
-<img width="1000" height="871" alt="image" src="https://github.com/user-attachments/assets/ae9f6651-6fb5-4d9e-aee9-c6adec5d7f5a" />
+<img width="1000" height="871" alt="image" src="https://github.com/KYUUBYZ/Kyuuby-Deimos/blob/main/Images/Kyuuby-Deimos-Schematic.png" />
 
 # Physical View:
-<img width="914" height="903" alt="image" src="https://github.com/user-attachments/assets/b4adcef2-6b06-4415-adef-aeb980f4be76" />
+<img width="914" height="903" alt="image" src="https://github.com/KYUUBYZ/Kyuuby-Deimos/blob/main/Images/Kyuuby-Deimos.png" />
 
 
 Everything made by me and with the help of internet!
