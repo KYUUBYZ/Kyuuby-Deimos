@@ -47,10 +47,10 @@ You will find a "detailed" (hope its detailed enough) guide in /Firmware.
 <img width="1478" height="839" alt="image" src="https://github.com/KYUUBYZ/Kyuuby-Deimos/blob/main/Images/Kyuuby-Deimos-Physical%20View.png" />
 
 # PCB:
-<img width="1000" height="871" alt="image" src="https://github.com/KYUUBYZ/Kyuuby-Deimos/blob/main/Images/Kyuuby-Deimos-Schematic.png" />
+<img width="1000" height="871" alt="image" src="https://github.com/KYUUBYZ/Kyuuby-Deimos/blob/main/Images/Kyuuby-Deimos.png" />
 
 # Physical View:
-<img width="914" height="903" alt="image" src="https://github.com/KYUUBYZ/Kyuuby-Deimos/blob/main/Images/Kyuuby-Deimos.png" />
+<img width="914" height="903" alt="image" src="https://github.com/KYUUBYZ/Kyuuby-Deimos/blob/main/Images/Kyuuby-Deimos-Schematic.png" />
 
 
 Everything made by me and with the help of internet!
