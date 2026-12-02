@@ -1,33 +1,33 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
-CC0805KRX7R9BB104,20,LCSC,0.0139,0.28,https://www.lcsc.com/product-detail/C49678.html
-CL21B225KAFNNNE,10,LCSC,0.0238,0.24,https://www.lcsc.com/product-detail/C19110.html
-AC0805KKX7R5BB105,20,LCSC,0.0290,0.58,https://www.lcsc.com/product-detail/C3869051.html
-CL21A475KAQNNNE,20,LCSC,0.0223,0.45,https://www.lcsc.com/product-detail/C1779.html
-CL21A106KAYNNNE,20,LCSC,0.0309,0.62,https://www.lcsc.com/product-detail/C15850.html
-CC0805JRNPO9BN330,100,LCSC,0.0067,0.67,https://www.lcsc.com/product-detail/C107115.html
-TCC0805X7R103K251DT,100,LCSC,0.0061,0.61,https://www.lcsc.com/product-detail/C282726.html
-CL21B474KBFNNNE,20,LCSC,0.0183,0.37,https://www.lcsc.com/product-detail/C13967.html
-MCA08HQ0R8C251T7,5,LCSC,0.3037,1.52,https://www.lcsc.com/product-detail/C42432083.html
-TCC0805COG101J500BT,50,LCSC,0.0053,0.27,https://www.lcsc.com/product-detail/C376859.html
-MCA08HQ0R5C251T7,5,LCSC,0.2234,1.12,https://www.lcsc.com/product-detail/C42432082.html
-MCA08HQ1R2C251T7,5,LCSC,0.3010,1.51,https://www.lcsc.com/product-detail/C42432085.html
-MPZ1608S601ATA00,10,LCSC,0.0127,0.13,https://www.lcsc.com/product-detail/C107335.html
-SX1280IMLTRT,1,LCSC,4.6402,4.64,https://www.lcsc.com/product-detail/C125969.html
-TYPE-C16PIN,10,LCSC,0.0596,0.60,https://www.lcsc.com/product-detail/C393939.html
-MLZ2012M150WT000,10,LCSC,0.0745,0.75,https://www.lcsc.com/product-detail/C383402.html
-AHW2012C-3N0JTF,10,LCSC,0.0378,0.38,https://www.lcsc.com/product-detail/C19633912.html
-0805W8F1002T5E,100,LCSC,0.0032,0.32,https://www.lcsc.com/product-detail/C17414.html
-0805W8F5101T5E,100,LCSC,0.0027,0.27,https://www.lcsc.com/product-detail/C27834.html
-HRC0805J000 FNTN,100,LCSC,0.0016,0.16,https://www.lcsc.com/product-detail/C54921246.html
-RC0805FR-071KL,100,LCSC,0.0028,0.28,https://www.lcsc.com/product-detail/C95781.html
-STM32F405RGT6,1,LCSC,6.6009,6.60,https://www.lcsc.com/product-detail/C15742.html
-BMI270,1,LCSC,2.4123,2.41,https://www.lcsc.com/product-detail/C2836813.html
-W25Q128DR-TD,1,LCSC,2.5194,2.52,https://www.lcsc.com/product-detail/C49211308.html
-AP2112K-3.3TRG1,5,LCSC,0.1121,0.56,https://www.lcsc.com/product-detail/C23380830.html
+STM32F405RGT6,1,LCSC,6.8402,6.84,https://www.lcsc.com/product-detail/C15742.html
+SX1280IMLTRT,1,LCSC,4.6672,4.67,https://www.lcsc.com/product-detail/C125969.html
+W25Q128DR-TD,1,LCSC,2.6519,2.65,https://www.lcsc.com/product-detail/C49211308.html
+BMI270,1,LCSC,2.4181,2.42,https://www.lcsc.com/product-detail/C2836813.html
+MCA08HQ0R8C251T7 (0.8pF),5,LCSC,0.3196,1.60,https://www.lcsc.com/product-detail/C42432083.html
+MCA08HQ1R2C251T7 (1.2pF),5,LCSC,0.3168,1.58,https://www.lcsc.com/product-detail/C42432085.html
+MCA08HQ0R5C251T7 (0.5pF),5,LCSC,0.2351,1.18,https://www.lcsc.com/product-detail/C42432082.html
+XC32M4 (8MHz),5,LCSC,0.2014,1.01,https://www.lcsc.com/product-detail/C2905353.html
 USBLC6-2SC6,5,LCSC,0.1536,0.77,https://www.lcsc.com/product-detail/C7519.html
+MLZ2012M150WT000 (15µH),10,LCSC,0.0761,0.76,https://www.lcsc.com/product-detail/C383402.html
+LQP03HQ2N5B02D,20,LCSC,0.0368,0.74,https://www.lcsc.com/product-detail/C237441.html
+CC0805JRNPO9BN330,100,LCSC,0.007,0.70,https://www.lcsc.com/product-detail/C107115.html
+TYPE-C16PIN,10,LCSC,0.0627,0.63,https://www.lcsc.com/product-detail/C393939.html
+CF4052 (52MHz),5,LCSC,0.1241,0.62,https://www.lcsc.com/product-detail/C7294606.html
+CL21A106KAYNNNE,20,LCSC,0.0305,0.61,https://www.lcsc.com/product-detail/C15850.html
+AP2112K-3.3TRG1,5,LCSC,0.1121,0.56,https://www.lcsc.com/product-detail/C23380830.html
+CL21A475KAQNNNE,20,LCSC,0.0207,0.41,https://www.lcsc.com/product-detail/C1779.html
+AHW2012C-3N0JTF,10,LCSC,0.0397,0.40,https://www.lcsc.com/product-detail/C19633912.html
 ANT2012LL13R2400A,1,LCSC,0.3587,0.36,https://www.lcsc.com/product-detail/C19192917.html
-XC32M4-8.000-F18LJDT,5,LCSC,0.1811,0.91,https://www.lcsc.com/product-detail/C2905353.html
-CF4052M00010001,5,LCSC,0.1179,0.59,https://www.lcsc.com/product-detail/C7294606.html
-LQP03HQ2N5B02D,20,LCSC,0.0368,0.74,https://www.lcsc.com/it/product-detail/C237441.html
+CL21B474KBFNNNE,20,LCSC,0.0171,0.34,https://www.lcsc.com/product-detail/C13967.html
+0805W8F1002T5E,100,LCSC,0.0032,0.32,https://www.lcsc.com/product-detail/C17414.html
+AC0805KKX7R5BB105,20,LCSC,0.0297,0.29,https://www.lcsc.com/product-detail/C3869051.html
+CC0805KRX7R9BB104,20,LCSC,0.0139,0.28,https://www.lcsc.com/product-detail/C49678.html
+RC0805FR-071KL,100,LCSC,0.0028,0.28,https://www.lcsc.com/product-detail/C95781.html
+TCC0805COG101J500BT,50,LCSC,0.0053,0.27,https://www.lcsc.com/product-detail/C376859.html
+0805W8F5101T5E,100,LCSC,0.0027,0.27,https://www.lcsc.com/product-detail/C27834.html
+CL21B225KAFNNNE,10,LCSC,0.0207,0.21,https://www.lcsc.com/product-detail/C19110.html
+TCC0805X7R103K251DT,100,LCSC,0.0062,0.21,https://www.lcsc.com/product-detail/C282726.html
+HRC0805J000 FNTN,100,LCSC,0.0017,0.17,https://www.lcsc.com/product-detail/C54921246.html
+MPZ1608S601ATA00,10,LCSC,0.0121,0.12,https://www.lcsc.com/product-detail/C107335.html
 PCB,1,JLPCB,2,2,
 Estimated total shipping,,,0.50,0.50,
